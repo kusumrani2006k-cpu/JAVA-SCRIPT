@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>new map</title>
+</head>
+<body>
+    
+</body>
+<script>
+    let map=new Map([
+        ["one",100],
+        ["two",200],
+        ["three",300],
+        ["four",400],
+        ["fave",500],
+        ["sex",600],
+        ["seven",700],
+    ]);
+    // console.log(map);
+
+    q=map.get("two");
+    map.set("eight",800);
+    console.log(map.has("five"));
+    console.log(map.size);
+
+    map.forEach(function(val,keys){
+        console.log(keys,val);
+        
+    });
+    for(r of map){
+        console.log(r);
+    };
+    for(r of map.keys()){
+        console.log(r);
+    };
+    for(r of map.values()){
+        console.log(r);
+    };
+    
+    for(r of map.entries()){
+        console.log(r);
+    }
+
+
+</script>
+</html>

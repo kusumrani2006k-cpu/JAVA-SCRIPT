@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+          div{
+            border-bottom: 1px solid red;
+            width: 100px;
+            font-family: sans-serif;
+
+        }
+    </style>
+</head>
+<body>
+    
+</body>
+<script>
+    let rowsss=prompt("please enter number of your choice","");
+
+    function pattern(createrow){
+        document.write("<h1>"+"you are enqure about the number of rorows as"+" : "+rowsss+"</h1>"+"<br>");
+
+            for(let i=1; i<=rowsss; i++){
+                for (let j=1; j<=i;j++){
+                    document.write("p");
+                };
+                document.write("<br>");
+
+            };
+            document.write("<hr>");
+            document.write(">h1>"+"and its reverse is :"+"</h1>");
+
+
+            for(let i=rowsss; i>1; i--){
+                for(let j=1; j<=i;j++){
+                    document.write("8");
+                };
+                    document.write("<br>");
+                }
+                 
+
+            };
+    
+    pattern(rowsss);
+</script>
+</html>

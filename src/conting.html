@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main{
+            font-size: 100px;
+            color: rgb(0, 255, 85);
+            margin-top: 200px;
+            margin-left: 80px;
+            text-shadow: 10px 10px 20px rgb(243, 31, 49);
+            text-align: center;
+            margin-top: 20px;
+ }
+
+       
+    </style>
+</head>
+<body>
+    <h1 id="main"></h1>
+    <button onclick="stop()">stop</button>
+
+    
+</body>
+<script>
+    let x=setInterval(count,5000);
+    let c=0;
+    function count(){
+        document.getElementById('main').innerText=c;
+        c++;
+    }
+    function stope(){
+        clearInterval(x);
+    }
+
+   
+</script>
+</html>

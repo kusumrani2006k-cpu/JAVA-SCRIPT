@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <div style="height: 200px; width: 400px; border: 10px solid palegreen; text-align: center; justify-content: center; padding: 100px; margin: 100px auto; background-color: aliceblue;">
+    <input type="number" name="firstnumbur" id="firstnumber" stape="any"/>
+    <select id="operation">
+
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+        
+     </select>
+     <input type="number" name="secondnumber" id="secondnumber" stype="any"/><br><br>
+     <button onclick="calculate()">calculate</button>
+       <input type="number" name="result" id="result" readonly=""/>
+    </div>
+     
+</body>
+<script>
+
+
+    function calculate(){
+        var op1=document.getElementById('firstnumber').value;
+         var op2=document.getElementById('secondnumber').value;
+          var op3=document.getElementById('operation').value;
+
+          if(op3 =='+') {
+            var result=parseInt(op1)+ parseInt(op2);
+
+          }
+          if(op3 =='-'){
+             var result=parseInt(op1)-parseInt(op2);
+          }
+          if(op3 =='*') {
+             var result=parseInt(op1)*parseInt(op2);
+          }
+           if(op3 =='/') {
+             var result=parseInt(op1)/parseInt(op2);
+
+           }
+           document.getElementById('result').value=result;
+      }
+
+
+
+      var x=10;
+      while(x>=0){
+        document.write("i am a honest man!"+"<br>");
+        x--;
+      }
+      var x=10;
+      do{
+        document.write("i am honest man!"+"<br>");
+        x--;
+      }
+      while(x>=0);
+
+
+
+      for(x=2; x<=20;x++){
+        if (x%5== 0)
+        continue;
+        document.write(+x+"<br>");
+      }
+      
+      for(x=0; x<=100;x++){
+        if (x == 10)
+        break;
+        document.write(+x+"<br>");
+      }
+
+      
+
+</script>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    place enter your number<br>
+    <input type="text" name="name" onkeyup="valu(this)">
+    <div id="result"></div>
+    
+</body>
+<script>
+    document.getElementById('result').style.color="red";
+
+    function valu(kuchhBhi){
+        if(isNaN(kuchhBhi.value)){
+            let x=document.getElementById('result').innerText="plase enter numbers onlay";
+            alart(x);
+        }else{
+            document.getElementById('result').innerText="";
+
+            if(kuchhBhi.value.length > 10){
+                document.getElementById("result").innerText="please enter onlay ten digits.";
+            }else{
+                document.getElementById("result").innerText="";
+            }
+        }
+    };
+</script>
+</html>

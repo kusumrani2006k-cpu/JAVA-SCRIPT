@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="res"></h1>
+   
+     <button onclick="getDate()">DATE</button>
+      <button onclick="getYear()">YEAR</button>
+       <button onclick="getMonth()">MONTH/button>
+        <button onclick="getHour()">HOUR</button>
+         <button onclick="getDay()">DAY</button>
+          <button onclick="getMinute()">MINUTE</button>
+           <button onclick="getTime()">TIME</button>
+            <button onclick="getSecond()">SECOND</button>
+             <button onclick="getDateToday()">DODAY'S DATE</button>
+    
+</body>
+<script>
+    let date=new Date();
+
+    document.write("<br>"+"<br><br>"+date+"<br>");
+    function getDate(){
+        document.getElementById('res').innerText=date;
+    }
+    function getYear(){
+        year=date.getFullYear();
+        Document.getElementById('res').innerText=year;
+
+}
+ function getMonth(){
+        monthr=date.getFullYear();
+        Document.getElementById('res').innerText=month;
+ }
+  function getMonth(){
+        month=["january","february","march","april date.getFullYear();
+        Document.getElementById('res').innerText=year;
+  }
+
+</script>
+</html>
